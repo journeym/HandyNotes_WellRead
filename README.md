@@ -1,0 +1,1 @@
+HandyNotes is a lightweight World of Warcraft addon that adds custom notes, markers, and pins to your world and mini maps. By itself, it acts as a base framework—most players pair it with expansion- or activity-specific plugins to track rares, treasures, profession nodes, and achievements. This is plugin for handynotes to track books for WellRead achievment
